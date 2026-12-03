@@ -1,0 +1,904 @@
+Build a modern, premium, responsive personal portfolio website for:
+
+RAFKI SAHASIKA RIYUDA
+
+Professional positioning:
+AI / Machine Learning / Deep Learning Enthusiast
+Computer Vision • Data Analytics • Graphic Design • Multimedia
+
+IMPORTANT:
+Use the attached CV as the primary source of truth for all personal information, education, experience, projects, certifications, skills, and achievements.
+
+Do NOT invent:
+- job titles
+- companies
+- projects
+- achievements
+- statistics
+- years of experience
+- clients
+- technologies not listed in the CV
+- fake testimonials
+- fake project metrics
+
+The website must feel like a real professional portfolio for a fresh graduate who combines technical AI/ML skills with strong visual design and multimedia experience.
+
+==================================================
+1. DESIGN DIRECTION
+==================================================
+
+Use the provided reference image as visual inspiration.
+
+The overall aesthetic should be:
+- modern
+- futuristic
+- premium
+- minimal
+- sophisticated
+- technology-oriented
+- visually impressive but not excessive
+- suitable for recruiters, companies, internship programs, and professional networking
+
+Visual style:
+- dark navy / near-black background
+- purple / violet / electric blue accent colors
+- subtle gradients
+- glassmorphism cards
+- soft glowing borders
+- subtle particle / neural-network background
+- clean typography
+- strong visual hierarchy
+- rounded cards
+- smooth hover effects
+- subtle shadows
+- generous spacing
+
+Do NOT simply clone the reference image.
+Use it only as inspiration for:
+- dark futuristic visual direction
+- glowing purple accents
+- network/particle background
+- card-based layout
+- smooth transitions
+- modern navigation
+
+The result should look like a custom professional portfolio for an AI/ML enthusiast and graphic designer.
+
+==================================================
+2. TECHNOLOGY
+==================================================
+
+Build the website using:
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+
+You may use lightweight libraries only when they provide real value.
+
+Allowed:
+- Tailwind CSS
+- Lucide Icons
+- GSAP
+- AOS
+- particles.js or a lightweight particle/network solution
+
+Avoid unnecessary frameworks.
+
+Prefer a lightweight architecture that is easy to maintain and deploy.
+
+Use semantic HTML and accessible components.
+
+The website must work perfectly on:
+- desktop
+- laptop
+- tablet
+- mobile
+
+==================================================
+3. WEBSITE STRUCTURE
+==================================================
+
+The website must have these main sections:
+
+1. Navigation
+2. Hero
+3. About Me
+4. Professional Experience
+5. Selected Projects / Portfolio
+6. Skills
+7. Certifications & Achievements
+8. Contact
+9. Footer
+
+Navigation should contain:
+
+Home
+About
+Experience
+Projects
+Skills
+Contact
+
+Add a prominent CTA button:
+"Let's Connect"
+
+Navigation should become a mobile hamburger menu on smaller screens.
+
+==================================================
+4. HERO SECTION
+==================================================
+
+Create a strong first impression.
+
+Hero headline:
+
+"AI / ML Enthusiast
+& Creative Visual Designer"
+
+Alternative supporting line:
+
+"Computer Vision • Deep Learning • Data Analytics • Graphic Design"
+
+Introduce Rafki as:
+
+"Fresh Graduate in Computer Engineering / Sistem Komputer with a strong interest in Artificial Intelligence, Machine Learning, Computer Vision, Data Analytics, and Visual Design."
+
+The CV states:
+- Universitas Sriwijaya
+- Computer System / Sistem Komputer
+- GPA 3.94 / 4.00
+- AI, data analytics, image processing, computer vision, IoT, multimedia and leadership experience
+
+Use these facts accurately.
+
+Include CTA buttons:
+"Explore My Work"
+"Contact Me"
+
+Also provide a secondary link:
+"Download CV"
+
+Hero visual:
+Instead of a generic stock developer illustration, create a sophisticated visual composition that represents Rafki's two professional sides:
+
+TECHNICAL SIDE:
+- AI
+- Deep Learning
+- Computer Vision
+- Data Analytics
+- Python
+- YOLOv8
+
+CREATIVE SIDE:
+- Figma
+- Photoshop
+- Illustrator
+- Photography
+- Videography
+- Graphic Design
+
+Possible visual concept:
+A futuristic glowing profile card / digital workspace showing AI neural-network elements mixed with creative design elements.
+
+Do not fabricate professional photos.
+If no profile photo is available, use an elegant abstract visual instead.
+
+Add subtle animated particles / network lines in the background.
+
+==================================================
+5. HERO STATISTICS
+==================================================
+
+Do NOT use fake statistics like:
+"14+ Years Experience"
+"50+ Projects"
+"1.5K+ Clients"
+
+The reference image contains those numbers, but they are NOT appropriate for Rafki.
+
+Instead use truthful highlights based on the CV:
+
+"3.94 / 4.00"
+GPA
+
+"2022 – 2026"
+Universitas Sriwijaya
+
+"AI + Design"
+Professional Focus
+
+Optionally:
+"Research + Projects"
+Experience Type
+
+Make the statistics visually elegant and subtle.
+
+==================================================
+6. ABOUT ME
+==================================================
+
+Create an About Me section that tells a concise professional story.
+
+Content should be based on the CV:
+
+Rafki Sahasika Riyuda is a fresh graduate of Sistem Komputer at Universitas Sriwijaya with a GPA of 3.94/4.00.
+
+He has experience in:
+- Artificial Intelligence
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- Medical Image Processing
+- Data Analytics
+- IoT
+- Multimedia
+- Graphic Design
+- Team Leadership
+
+He has worked on medical imaging research involving VSD and ASD classification/segmentation, data analytics projects, IoT systems, and visual communication.
+
+He also has experience leading multimedia teams and working as a freelance graphic designer.
+
+The About section should communicate this positioning:
+
+"Combining analytical thinking with visual creativity to transform technical ideas into meaningful solutions and engaging visual experiences."
+
+Important:
+Keep the language professional and authentic.
+Do not make the description sound like an exaggerated senior developer.
+
+==================================================
+7. PROFESSIONAL EXPERIENCE
+==================================================
+
+Create a visually attractive timeline or vertical experience cards.
+
+Use ONLY the experiences from the CV.
+
+Experience:
+
+A. ISys Research Group (ISysRG) / AIMed Center of Excellence
+Role:
+Deep Learning Research Member
+
+June 2025 – July 2026
+
+Focus:
+- Medical Imaging
+- VSD classification
+- YOLOv8
+- Deep Learning
+- Echocardiography
+- Image preprocessing
+- Data augmentation
+- Model training and evaluation
+
+B. Google Developer Groups On Campus
+Role:
+Machine Learning Enthusiast
+
+January 2025 – December 2025
+
+Highlight:
+- AI projects
+- Machine learning collaboration
+- Data Analyst mentoring
+- Microsoft Power BI
+- Google Cloud Roadshow x Build With AI UNSRI 2025
+- Publication & Documentation responsibilities
+- Multimedia and graphic design
+
+C. MSIB Batch 7 – MariBelajar
+Role:
+AI Fundamental & Data Analyst
+
+September 2024 – December 2024
+
+Highlight:
+- Artificial Intelligence
+- Data Analytics
+- NLP
+- Microsoft Fabric
+- Azure AI
+- Practical projects
+- Industry-oriented learning
+
+D. PT Kereta Api Indonesia Divisi Regional III Palembang
+Role:
+Internet of Things Enthusiast / Internship
+
+July 2024 – August 2024
+
+Highlight:
+- ESP8266
+- DHT11
+- Arduino IDE
+- AC monitoring
+- Temperature monitoring
+- IR LED
+- Blynk
+- Telegram Bot
+- Real-time notifications
+- Data analysis
+
+E. Freelance Graphic Designer
+2024 – Present
+
+Highlight:
+- Instagram feed design
+- Posters
+- Banners
+- Digital content
+- Visual identity
+- Client communication
+- Revision management
+- Timeline management
+
+F. BEM KM Fakultas Ilmu Komputer Universitas Sriwijaya
+Role:
+Head of Multimedia Division
+
+January 2024 – December 2024
+
+Highlight:
+- Team leadership
+- Multimedia strategy
+- Photography
+- Videography
+- Graphic design
+- Cross-division collaboration
+- Content production
+
+G. BEM KM Fakultas Ilmu Komputer Universitas Sriwijaya
+Role:
+Multimedia Division Staff
+
+February 2023 – December 2023
+
+Include notable responsibilities:
+- Head of Publication & Documentation for selected events
+- PIC Visual Design for Technology Euphoria 2023
+- Graphic design for multiple university events
+
+Use a timeline interaction where cards animate into view while scrolling.
+
+==================================================
+8. PORTFOLIO / SELECTED PROJECTS
+==================================================
+
+This is one of the MOST IMPORTANT sections.
+
+Create a premium project gallery with large visual cards.
+
+Each project should have:
+- project image / thumbnail
+- project title
+- category
+- short description
+- technologies
+- "View Project" button where a real link exists
+- modal/detail panel for additional information
+
+Use these real projects from the CV:
+
+PROJECT 01
+Skripsi — Klasifikasi Ukuran Ventricular Septal Defect (VSD) Menggunakan Deep Learning
+
+Category:
+Medical AI / Computer Vision / Deep Learning
+
+Description:
+Developed a two-stage segmentation-based framework for classifying VSD size from pediatric echocardiography images/videos.
+
+Technologies:
+YOLOv8
+ResNet50
+EfficientNet-B0
+DenseNet121
+CLAHE
+Image Filtering
+Laplacian
+Image Augmentation
+
+Views:
+5CH
+LA
+SA
+
+Make this the FEATURED PROJECT.
+
+Visually emphasize that this is the main research project.
+
+--------------------------------------------------
+
+PROJECT 02
+Segmentasi Atrial Septal Defect (ASD) View 4CH
+
+Category:
+Computer Vision / Medical Imaging
+
+Description:
+Developed YOLOv8 Instance Segmentation for cardiac structure segmentation from 4CH echocardiography images.
+
+Classes:
+IVS
+IAS
+Hole
+
+Evaluation:
+mAP@0.5
+IoU
+F1-Score
+Confusion Matrix
+
+The CV records:
+mAP@0.5 = 0.803
+IoU = 0.5483
+
+Also mention:
+Streamlit interactive inference prototype.
+
+--------------------------------------------------
+
+PROJECT 03
+Prediction Risiko Kredit
+
+Category:
+Machine Learning / Data Science
+
+Description:
+Compared XGBoost and Random Forest for credit risk prediction through machine learning experiments and model evaluation.
+
+Technologies:
+Python
+XGBoost
+Random Forest
+
+--------------------------------------------------
+
+PROJECT 04
+Dashboard Analitik Layanan Kesehatan
+
+Category:
+Data Analytics / Data Visualization
+
+Description:
+Developed a healthcare service analytics dashboard as part of the MSIB / MariBelajar Data Analyst & AI project.
+
+Use a dashboard-style thumbnail if project visuals are available.
+
+--------------------------------------------------
+
+PROJECT 05
+IoT AC Control & Server Room Temperature Monitoring
+
+Category:
+IoT / Embedded System
+
+Description:
+Developed an IoT system for server room temperature monitoring and remote AC control at PT Kereta Api Indonesia Divisi Regional III Palembang.
+
+Technologies:
+ESP8266
+DHT11
+Arduino IDE
+IR LED
+Blynk
+Telegram Bot
+
+--------------------------------------------------
+
+PROJECT 06
+Analisis Wardriving Kota Lahat
+
+Category:
+Network Analysis / Data Visualization
+
+Description:
+Collected and explored Wi-Fi network data using WiGLE and Google Earth, then visualized the findings as a poster.
+
+Achievement:
+Best Poster – COMNETS ACM Student Chapter Team
+
+--------------------------------------------------
+
+PROJECT 07
+Implementation of Feature Selection for Optimizing Voice Detection Based on Gender using Random Forest
+
+Category:
+Research Publication / Machine Learning
+
+Description:
+Co-authored publication in Computer Engineering and Applications Journal, Volume 14 No. 2 (2025).
+
+--------------------------------------------------
+
+PROJECT 08
+Graphic Design & Multimedia Projects
+
+Category:
+Graphic Design / Visual Communication
+
+Create a separate creative portfolio subsection containing:
+- Instagram feed designs
+- Posters
+- Banners
+- Event branding
+- Photography
+- Videography
+- Multimedia production
+
+This section should visually differentiate itself from the technical AI projects.
+
+==================================================
+9. PORTFOLIO INTERACTION
+==================================================
+
+Implement project filtering.
+
+Filter categories:
+
+All
+AI / ML
+Computer Vision
+Data Analytics
+IoT
+Graphic Design
+Research
+
+When a category is selected:
+- cards animate smoothly
+- filtering should happen without page reload
+- use subtle scale/fade animation
+
+Featured AI projects should visually stand out.
+
+==================================================
+10. SKILLS SECTION
+==================================================
+
+Create an interactive skills section.
+
+Divide skills into four categories:
+
+AI & Computer Vision
+- Python
+- PyTorch
+- YOLOv8
+- ResNet50
+- EfficientNet-B0
+- DenseNet121
+- ViT-B16
+- Image Processing
+- Image Segmentation
+- Image Classification
+
+Data Analytics
+- Python
+- Jupyter Notebook
+- Google Colab
+- Kaggle
+- Microsoft Power BI
+- Microsoft Fabric
+- Data Visualization
+
+Programming & Systems
+- Python
+- Java
+- MySQL
+- Arduino
+- ESP8266
+- Linux / Ubuntu
+- Embedded Systems
+- IoT
+
+Design & Multimedia
+- Figma
+- Adobe Photoshop
+- Adobe Illustrator
+- CapCut
+- Alight Motion
+- Photography
+- Videography
+- Visual Content Production
+
+Do NOT use exaggerated percentage skill bars such as:
+"React 90%"
+"Tailwind 85%"
+
+These were present in the reference but are not suitable for the actual CV.
+
+Instead use:
+- technology chips
+- icon cards
+- grouped skill cards
+- subtle animated tags
+
+==================================================
+11. CERTIFICATIONS & ACHIEVEMENTS
+==================================================
+
+Create a compact but elegant section.
+
+Include:
+
+Microsoft Certified: Azure AI Fundamental — 2024
+
+AI Engineer — PT. MariBelajar Indonesia Cerdas — 2024
+
+Data Analysis dengan Python — PT. MariBelajar Indonesia Cerdas — 2024
+
+Visualisasi Data dengan Power BI — PT. MariBelajar Indonesia Cerdas — 2024
+
+Data Fundamental — PT. MariBelajar Indonesia Cerdas — 2024
+
+Manajemen Proyek dan Teknologi Informasi — PT. MariBelajar Indonesia Cerdas — 2024
+
+Kreativitas dan Berpikir Kritis — PT. MariBelajar Indonesia Cerdas — 2024
+
+Best Poster “Wardriving” — COMNETS ACM Student Chapter Team — 2024
+
+Java Programming Class by Dicoding — 2022
+
+Keep the layout compact and professional.
+
+==================================================
+12. CONTACT SECTION
+==================================================
+
+Create a strong CTA section.
+
+Headline:
+
+"Let's Build Something Meaningful."
+
+Supporting copy:
+
+"Interested in AI, Computer Vision, Data Analytics, or creative visual projects? Let's connect and explore opportunities together."
+
+Display:
+
+Email:
+rafkirafki551@gmail.com
+
+LinkedIn:
+https://www.linkedin.com/in/rafkiSahasikaRiyuda
+
+Location:
+Lahat, South Sumatera, Indonesia
+
+Do NOT display sensitive or unnecessary personal information.
+
+Add buttons:
+
+"Email Me"
+"LinkedIn"
+
+Use actual links.
+
+Create a modern contact form:
+
+Name
+Email
+Message
+Send Message
+
+Since this is a frontend portfolio, implement validation and a polished success state. Do not pretend the form actually sends data unless a backend/service is configured.
+
+==================================================
+13. FOOTER
+==================================================
+
+Footer should contain:
+
+RAFKI SAHASIKA RIYUDA
+
+AI / ML • Computer Vision • Data Analytics • Graphic Design
+
+Copyright © 2026 Rafki Sahasika Riyuda
+
+Add social links only when real URLs are available.
+
+==================================================
+14. ANIMATION
+==================================================
+
+The website should feel smooth and alive, but not overloaded.
+
+Implement:
+
+- smooth scrolling
+- fade-up reveal on scroll
+- staggered card animations
+- subtle hover lift
+- glowing hover borders
+- animated gradient backgrounds
+- subtle floating elements
+- text reveal for Hero
+- animated navigation indicator
+- portfolio filtering animation
+- image hover zoom
+- modal transitions
+- mobile menu animation
+- button hover effects
+
+Use IntersectionObserver or a lightweight animation library.
+
+Animation speed should generally be between 200ms–700ms.
+
+Avoid excessive bouncing or flashy animations.
+
+The website should feel premium rather than like a template.
+
+==================================================
+15. BACKGROUND EFFECT
+==================================================
+
+Create a subtle abstract neural-network / digital mesh background similar to the reference.
+
+Possible implementation:
+- CSS radial gradients
+- canvas particles
+- lightweight particle system
+- connecting lines
+- glowing nodes
+
+Keep the background subtle enough that text remains highly readable.
+
+Do not cause performance issues.
+
+Disable or reduce expensive animation on mobile devices when necessary.
+
+==================================================
+16. RESPONSIVE DESIGN
+==================================================
+
+Desktop:
+- wide hero layout
+- two-column hero
+- multi-column portfolio grid
+- horizontal skill categories
+
+Tablet:
+- adaptive grid
+- readable typography
+- compact navigation
+
+Mobile:
+- single column
+- hamburger menu
+- large touch targets
+- cards stacked vertically
+- optimized animations
+- no horizontal overflow
+
+The website must be fully responsive.
+
+==================================================
+17. UX DETAILS
+==================================================
+
+Add:
+- sticky navigation
+- active section indicator
+- scroll progress indicator
+- back-to-top button
+- accessible keyboard navigation
+- hover states
+- focus states
+- loading state if necessary
+
+Use semantic HTML:
+<header>
+<nav>
+<main>
+<section>
+<article>
+<footer>
+
+Images must have descriptive alt text.
+
+==================================================
+18. TYPOGRAPHY
+==================================================
+
+Use a modern sans-serif typography system.
+
+Recommended:
+- Inter
+- Manrope
+- Plus Jakarta Sans
+- Space Grotesk for selected headings
+
+Use:
+- bold large typography for hero
+- medium-weight section headings
+- comfortable line-height
+- high contrast
+
+Avoid excessive all-caps text.
+
+==================================================
+19. VISUAL HIERARCHY
+==================================================
+
+The website should visually communicate:
+
+PRIMARY:
+AI / Machine Learning / Computer Vision
+
+SECONDARY:
+Data Analytics / IoT
+
+CREATIVE DIFFERENTIATOR:
+Graphic Design / Multimedia / Visual Communication
+
+LEADERSHIP:
+BEM Multimedia leadership and event creative management
+
+This combination is the key identity of the website.
+
+The portfolio should NOT make Rafki look like:
+- only a graphic designer
+- only a frontend developer
+- only a student
+
+Instead, the visitor should immediately understand:
+
+"Rafki is an AI/ML and Computer Vision enthusiast who also has strong data analytics, multimedia, graphic design, and leadership experience."
+
+==================================================
+20. CODE QUALITY
+==================================================
+
+Create clean, maintainable code.
+
+Recommended structure:
+
+/index.html
+/css/
+  style.css
+/js/
+  script.js
+/assets/
+  images/
+  icons/
+
+Use reusable CSS classes.
+
+Keep JavaScript modular.
+
+Comment only where useful.
+
+Avoid unnecessary dependencies.
+
+Optimize images.
+
+Use lazy loading for project images.
+
+Ensure no console errors.
+
+==================================================
+21. FINAL QUALITY CHECK
+==================================================
+
+Before finishing:
+
+1. Verify every personal detail against the CV.
+2. Remove every fabricated statistic or experience.
+3. Ensure all navigation links work.
+4. Ensure smooth scrolling works.
+5. Ensure portfolio filtering works.
+6. Ensure the mobile menu works.
+7. Ensure contact links are correct.
+8. Ensure there is no horizontal overflow.
+9. Ensure responsive layout works on mobile.
+10. Ensure animations do not reduce readability.
+11. Ensure accessibility basics are implemented.
+12. Ensure the design looks premium on both desktop and mobile.
+
+Most importantly:
+The final website should feel like a real portfolio of an AI/ML researcher, Computer Vision enthusiast, data analyst, and graphic designer — not a generic "software developer template".
+
+Use the provided reference image as visual inspiration while creating a significantly more personalized design based on Rafki Sahasika Riyuda's CV.
